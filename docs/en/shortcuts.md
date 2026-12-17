@@ -1,8 +1,8 @@
-[← EVA](README.md) · [Español](../es/shortcuts.md) / [English](../en/shortcuts.md)
+[← Nightfall](README.md) · [Español](../es/shortcuts.md) / [English](../en/shortcuts.md)
 
 # Complete shortcut reference
 
-**Super is the Windows key.** You can change any shortcut in **Settings → Keyboard**. EVA detects whether you use a desktop PC or a laptop and picks the matching column.
+**Super is the Windows key.** You can change any shortcut in **Settings → Keyboard**. Nightfall detects whether you use a desktop PC or a laptop and picks the matching column.
 
 ## Applications and desktop
 
@@ -15,7 +15,7 @@
 | TUXSTORE | `Super+S` | `Super+S` |
 | Calculator | `Super+C` | `Super+C` |
 | Game cover library | `Super+0` | `Super+Alt+0` |
-| EVA AI | `Super+I` | `Super+I` |
+| Nightfall AI | `Super+I` | `Super+I` |
 | Open application shelf | `Super+B` | `Super+B` |
 | Window overview | `Tab` | `Tab` |
 | Activities | `Super+A` | `Super+A` |
@@ -111,6 +111,6 @@
 | Paste | `Ctrl+V` |
 | Undo | `Ctrl+Z` |
 | Copy in Kitty | `Ctrl+Shift+C` |
-| Paste in EVA Kitty | `Ctrl+V` |
+| Paste in Nightfall Kitty | `Ctrl+V` |
 
-Volume, brightness and keyboard-light keys only show up if your computer has them; on laptops you may need to hold Fn. `Alt+Esc` closes EVA at once: use it only if the desktop freezes. Workspaces 5 to 10 are turned on in **Settings → Personalization**.
+Volume, brightness and keyboard-light keys only show up if your computer has them; on laptops you may need to hold Fn. `Alt+Esc` closes Nightfall at once: use it only if the desktop freezes. Workspaces 5 to 10 are turned on in **Settings → Personalization**.

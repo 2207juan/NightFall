@@ -1,8 +1,8 @@
-[← EVA](README.md) · [Español](../es/shortcuts.md) / [English](../en/shortcuts.md)
+[← Nightfall](README.md) · [Español](../es/shortcuts.md) / [English](../en/shortcuts.md)
 
 # Referencia completa de atajos
 
-**Super es la tecla Windows.** Puedes cambiar cualquier atajo en **Ajustes → Teclado**. EVA detecta si usas un PC o un portátil y elige la columna correspondiente.
+**Super es la tecla Windows.** Puedes cambiar cualquier atajo en **Ajustes → Teclado**. Nightfall detecta si usas un PC o un portátil y elige la columna correspondiente.
 
 ## Aplicaciones y escritorio
 
@@ -15,7 +15,7 @@
 | TUXSTORE | `Super+S` | `Super+S` |
 | Calculadora | `Super+C` | `Super+C` |
 | Biblioteca de carátulas | `Super+0` | `Super+Alt+0` |
-| EVA IA | `Super+I` | `Super+I` |
+| Nightfall IA | `Super+I` | `Super+I` |
 | Estantería de aplicaciones abiertas | `Super+B` | `Super+B` |
 | Vista general | `Tab` | `Tab` |
 | Actividades | `Super+A` | `Super+A` |
@@ -111,6 +111,6 @@
 | Pegar | `Ctrl+V` |
 | Deshacer | `Ctrl+Z` |
 | Copiar en Kitty | `Ctrl+Shift+C` |
-| Pegar en Kitty de EVA | `Ctrl+V` |
+| Pegar en Kitty de Nightfall | `Ctrl+V` |
 
-Las teclas de volumen, brillo y luz del teclado solo aparecen si tu equipo las tiene; en portátiles quizá debas pulsar Fn. `Alt+Esc` cierra EVA de golpe: úsalo solo si el escritorio se queda bloqueado. Los escritorios 5 a 10 se activan en **Ajustes → Personalización**.
+Las teclas de volumen, brillo y luz del teclado solo aparecen si tu equipo las tiene; en portátiles quizá debas pulsar Fn. `Alt+Esc` cierra Nightfall de golpe: úsalo solo si el escritorio se queda bloqueado. Los escritorios 5 a 10 se activan en **Ajustes → Personalización**.
