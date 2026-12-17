@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -11,14 +11,14 @@
 </head>
 <body>
 <main>
-<header><h1 id="title">EVA — Preview</h1><nav aria-label="Navegación"><a id="language" href="?lang=en">English</a><a href="https://github.com/2207juan/EVA">GitHub ↗</a></nav></header>
+<header><h1 id="title">EVA — Preview</h1><nav aria-label="Navigation"><a id="language" href="?lang=es">Español</a><a href="https://github.com/2207juan/EVA">GitHub ↗</a></nav></header>
 <video id="video" controls playsinline preload="metadata" aria-label="EVA Preview"></video>
 <p id="error" hidden></p>
 <noscript><p><a href="../assets/tours/eva-es.mp4">Preview — Español</a> · <a href="../assets/tours/eva-en.mp4">Preview — English</a></p></noscript>
 </main>
 <script>
 const params = new URLSearchParams(location.search);
-const lang = params.get('lang') === 'en' ? 'en' : 'es';
+const lang = params.get('lang') === 'es' ? 'es' : 'en';
 const original = params.get('video') === 'original';
 const video = document.getElementById('video');
 const title = original ? 'EVA' : 'EVA — Preview';
