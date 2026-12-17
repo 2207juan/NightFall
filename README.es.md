@@ -10,8 +10,6 @@
 
 <img src="assets/gallery/login-es.webp" alt="Tu video o imagen de fondo; cada letra de la contraseña aparece con su propia figura animada." width="100%"/>
 
-<p align="center"><a href="https://2207juan.github.io/EVA/preview/?video=preview&lang=es">Ver el video de presentación (versión anterior)</a></p>
-
 <img src="assets/design/section-desktop-es.svg" alt="Escritorio y lanzador" width="100%"/>
 
 <img src="assets/gallery/desktop-es.jpg" alt="Escritorio nuevo y lanzador con iconos rediseñados: Internet, multimedia, juegos y más." width="100%"/>
@@ -24,9 +22,9 @@
 
 <img src="assets/gallery/personalize-es.jpg" alt="Colores, fuentes, fondos y los paneles de apariencia en un solo lugar." width="100%"/>
 
-<img src="assets/design/section-apps-es.svg" alt="Moon Store, Prisma y Hikari" width="100%"/>
+<img src="assets/design/section-apps-es.svg" alt="Moon Store, Prisma, Hikari y WinX" width="100%"/>
 
-<img src="assets/gallery/apps-es.jpg" alt="Moon Store (Flathub, Arch y AUR), el nuevo Prisma y Hikari, el navegador propio de Nightfall." width="100%"/>
+<img src="assets/gallery/apps-es.jpg" alt="Moon Store (Flathub, Arch y AUR), el nuevo Prisma, Hikari (navegador propio) y WinX para tus juegos y apps de Windows." width="100%"/>
 
 <img src="assets/design/section-system-es.svg" alt="Sistema" width="100%"/>
 
