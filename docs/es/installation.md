@@ -10,3 +10,5 @@
 6. Al terminar, reinicia y retira el USB cuando se indique. Nightfall arrancará desde el disco donde la instalaste.
 
 La ISO de 32 bits requiere **i686 con SSE2** y **BIOS o UEFI de 32 bits**. Para un procesador de 64 bits, usa la ISO (64), aunque tenga poca RAM.
+
+[Actualizar Nightfall](actualizar.md): comandos para una instalación normal o para trabajar con el código.

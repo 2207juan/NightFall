@@ -6,6 +6,10 @@
 
 <p align="center"><a href="https://drive.google.com/drive/folders/1uZRp9SGSDykXUKvbprnLntPWDCimsDnt?usp=sharing"><img src="assets/design/nav-iso-es.svg" alt="DESCARGAR · ISO 64" height="46"/></a> <a href="https://github.com/2207juan/EVA/releases/tag/v2026.11.21-i686"><img src="assets/design/nav-iso32-es.svg" alt="ISO · 32 BITS" height="46"/></a> <a href="https://github.com/2207juan/EVA/blob/main/docs/es/compatibility.md"><img src="assets/design/nav-pc-es.svg" alt="TU PC · INFO" height="46"/></a> <a href="https://github.com/2207juan/EVA/blob/main/docs/es/installation.md"><img src="assets/design/nav-install-es.svg" alt="INSTALAR · GUÍA" height="46"/></a> <a href="https://github.com/2207juan/EVA/blob/main/docs/es/shortcuts.md"><img src="assets/design/nav-keys-es.svg" alt="ATAJOS · VER" height="46"/></a> <a href="https://webdesing-40d1a.web.app/"><img src="assets/design/nav-web-es.svg" alt="WEB · NIGHTFALL" height="46"/></a></p>
 
+### Actualizaciones
+
+En Nightfall instalado: `night-update`. [Comandos y uso desde cualquier carpeta](docs/es/actualizar.md).
+
 <img src="assets/design/section-login-es.svg" alt="Inicio de sesión" width="100%"/>
 
 <img src="assets/gallery/login-es.webp" alt="Tu video o imagen de fondo; cada letra de la contraseña aparece con su propia figura animada." width="100%"/>
