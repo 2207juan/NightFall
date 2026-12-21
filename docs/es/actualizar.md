@@ -8,7 +8,10 @@ Desde cualquier carpeta de la terminal, como tu usuario habitual:
 night-update
 ```
 
-Actualiza Nightfall y los paquetes del sistema usando los repositorios configurados. No necesitas descargar este GitHub ni reinstalar la ISO. Confirma el resumen y autentícate cuando el sistema lo pida.
+- **64 bits** actualiza Nightfall y la base del sistema.
+- **32 bits** actualiza el escritorio y el compositor. Si instalaste la ISO i686 del 20 de diciembre de 2026, sigue una vez los pasos del [canal i686 firmado](https://github.com/2207juan/NightFall/releases/tag/packages-i686).
+
+Confirma el resumen y autentícate cuando el sistema lo pida. Puedes actualizar desde tu instalación existente.
 
 Para consultar versiones y si hace falta reiniciar:
 
